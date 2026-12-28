@@ -1,7 +1,7 @@
-"""Record a 30-second video of the live fraud page: docs/videos/fraud.mp4, and its cover.   python tools/live_clip.py [OUT_DIR]
+"""Record a 30-second video of the live fraud page: docs/videos/fraud.mp4, and its cover.   python tools/live_clip.py [OUT_DIR] [--tall]
 
 The page's own clock is stopped, and every picture moves it a thirtieth of a second. So the video runs smoothly on a slow computer too.
-Two browsers play the same story, and each records one half of it.
+Two browsers play the same story, and each records one half of it. --tall makes an upright video for a post, which is mostly read on phones.
 """
 import subprocess
 import sys
@@ -14,7 +14,9 @@ import imageio_ffmpeg
 from recorder import FPS, Browser, Clip
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT / "docs/videos"
+TALL = "--tall" in sys.argv
+OUT = Path(next((a for a in sys.argv[1:] if a != "--tall"), ROOT / "docs/videos"))
+SIZE, VIDEO = ((864, 1080), "1080:1350") if TALL else ((1536, 864), "1920:1080")
 PAGE = (ROOT / "docs/fraud/index.html").as_uri() + "#still"
 HALF = 14 * FPS
 TICK = f"""(() => {{ if (!inside.isOpen) step(1 / {FPS});
@@ -24,7 +26,10 @@ LAYER = """(() => { const s = document.createElement('style'), d = document.crea
   __cap.style.minHeight = '44px'; __cap.style.fontFamily = '"Atkinson Hyperlegible Next"'; __cap.textContent = 'x'; d.append(__cap, __dot);
   s.textContent = `#layer {position:fixed; inset:0; width:100vw; height:100vh; margin:0; padding:0; border:0; background:none; overflow:hidden; pointer-events:none}`;
   document.body.append(s, d); d.showPopover();
-  s.textContent += `.screen, dialog {height:calc(100vh - ${__cap.offsetHeight}px) !important; min-height:0 !important} dialog {bottom:auto !important}` })()"""
+  s.textContent += `SCREEN {height:calc(100vh - ${__cap.offsetHeight}px) !important; min-height:0 !important} dialog {bottom:auto !important} EXTRA` })()"""
+LAYER = LAYER.replace("SCREEN", "dialog" if TALL else ".screen, dialog").replace("EXTRA", "header p, nav, #state {display:none !important} .map {height:350px !important}" if TALL else "")
+if TALL:
+    LAYER = LAYER.replace("'44px'", "'90px'")                      # room for two lines, so the bar doesn't change its height
 
 
 class Live(Clip):
@@ -71,14 +76,14 @@ def story(c: Live) -> None:
 
 
 def record(path: Path, second: bool) -> str:
-    with Browser(1536, 864, 1.25) as b:
+    with Browser(*SIZE, 1.25) as b:
         ready(b)
-        with Live(b, path, "1920:1080") as c:
+        with Live(b, path, VIDEO) as c:
             c.second = second
             story(c)
         seen = b.js("JSON.stringify([run.frauds, run.missed, +run.lost.toFixed(2)])")
         if second:
-            b.resize(1536, 864, 1)
+            b.resize(*SIZE, 1)
             ready(b)
             b.js("for (let i = 0; i < 50; i++) step(.1); setBug(true); for (let i = 0; i < 89; i++) step(.1); document.getAnimations().forEach(a => a.finish())")
             (OUT / "fraud.jpg").write_bytes(b.shot("jpeg", 84))
