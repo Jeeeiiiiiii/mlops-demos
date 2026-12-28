@@ -36,7 +36,7 @@
  },
  "replay-evaluation": {
   "branch": "main",
-  "commit": "c250c496d77fbb835319b65922ced21405f2c1a4",
+  "commit": "390e108d2d23dfba01607f3a25bb1dd81ecbca6d",
   "files": {
    "replay/run.py": "fbcc56604c0eb871fc85e48d8d306ed7374cd2fe76912583ab66c0073c02306a",
    "scenarios/missing_scene.py": "faee8fcfb009fa49260cf11eee0329fc20c3d29954dcd84d2a3d9e49bc757700"
@@ -44,7 +44,7 @@
  },
  "hybrid-training-platform": {
   "branch": "ly/why-waiting",
-  "commit": "770ef61003cd4eb231aee19d686f317583ad9391",
+  "commit": "dc5fa68e319d16dd5371f224d5fcbe8fa6b5113f",
   "files": {
    "gpuplat/why.py": "fac4ef9586f4281e0372b8fa6fae1a9cadaaec970bf6dcb16467c9120d41954c"
   }
