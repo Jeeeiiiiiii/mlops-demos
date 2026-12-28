@@ -1,0 +1,12 @@
+# Render reads this file when you create a "Blueprint" from this repo.
+services:
+  - type: web
+    name: mlops-demos
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run app.py --server.port $PORT --server.address 0.0.0.0
+    healthCheckPath: /_stcore/health
+    envVars:
+      - key: PYTHON_VERSION   # Render's default is newer than these packages support
+        value: 3.12.10

@@ -1,0 +1,16 @@
+<!doctype html><meta charset="utf-8"><title>terminal</title>
+<style>
+  html, body {margin: 0; height: 100%; background: #14171F;}
+  h1 {font: 650 38px/1.2 "Segoe UI", system-ui, sans-serif; color: #fff; margin: 0; padding: 40px 28px 22px; letter-spacing: -.01em; text-wrap: balance;}
+  #out {font: 23px/1.45 Consolas, "Cascadia Mono", monospace; color: #C9D1DE; padding: 0 28px; white-space: pre-wrap; overflow-wrap: anywhere;}
+  #out div {padding: 1px 0;} .cmd {color: #fff; margin-top: 34px;} .cmd::before {content: "> "; color: #7F8AA0;}
+  .good {color: #7BD88F;} .bad {color: #FF8A80;} #foot {position: fixed; left: 28px; bottom: 134px; font: 20px "Segoe UI", system-ui, sans-serif; color: #8FA0BC;}
+</style><h1></h1><div id="out"></div><div id="foot">Shortened. The results are from a real run.</div>
+<script>
+  const out = document.getElementById('out');
+  const title = (t) => { document.querySelector('h1').textContent = t; };
+  const line = (text, kind) => { const d = document.createElement('div'); d.className = kind || ''; d.textContent = text; out.append(d); };
+  const type = (text) => { let d = out.lastElementChild; if (!d || !d.dataset.typing) { d = document.createElement('div'); d.className = 'cmd'; d.dataset.typing = 1; out.append(d); } d.textContent = text; };
+  const enter = () => { delete out.lastElementChild.dataset.typing; };
+  const clean = () => { out.textContent = ''; };
+</script>

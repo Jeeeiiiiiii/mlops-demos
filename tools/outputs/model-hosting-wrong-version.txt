@@ -1,0 +1,8 @@
+PASS The candidate crashes at startup: RuntimeError: credit-default v3: gate result 'review' and not acknowledged: education=other or unknown; refusing to serve it
+PASS A plain test on the shared address passes anyway: 200 and the right answers, from v2 at commit-1
+PASS The release check fails on the shared address: WRONG RELEASE: not the expected release after 4 s: expected version 3, but 2 answered
+PASS The release check fails on the candidate's own address: WRONG RELEASE: not the expected release after 4 s: no connection (ConnectError)
+PASS The stable version still answers: v2
+PASS A healthy new image passes: OK: credit-default v2, revision commit-2
+PASS A change of model only, same image, is noticed: WRONG RELEASE: not the expected release after 4 s: expected version 2, but 1 answered
+7/7 checks passed

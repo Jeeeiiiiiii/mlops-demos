@@ -1,0 +1,2157 @@
+{
+"acarbose": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage"
+],
+"names": [
+"acarbose"
+]
+},
+"acetaminophen and ibuprofen": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"acetaminophen",
+"combogesic",
+"ibuprofen"
+]
+},
+"adalimumab-atto": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"adalimumab-atto",
+"amjevita"
+]
+},
+"adalimumab-ryvk": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"adalimumab-ryvk",
+"simlandi"
+]
+},
+"adapalene and benzoyl peroxide": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"adapalene",
+"adapalene and benzoyl peroxide",
+"benzoyl peroxide"
+]
+},
+"alprazolam": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"alprazolam"
+]
+},
+"amantadine hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"amantadine",
+"amantadine hydrochloride"
+]
+},
+"amiloride hydrochloride": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"amiloride",
+"amiloride hydrochloride"
+]
+},
+"amiodarone hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"amiodarone",
+"amiodarone hydrochloride"
+]
+},
+"amlodipine besylate": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"amlodipine",
+"amlodipine besylate"
+]
+},
+"amoxicillin": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"amoxicillin"
+]
+},
+"amoxicillin and clavulanate potassium": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"amoxicillin",
+"amoxicillin and clavulanate potassium",
+"clavulanate"
+]
+},
+"ampicillin and sulbactam": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"ampicillin",
+"ampicillin and sulbactam",
+"sulbactam"
+]
+},
+"anastrozole": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"anastrozole"
+]
+},
+"aripiprazole": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"aripiprazole"
+]
+},
+"atenolol": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"atenolol"
+]
+},
+"atomoxetine": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"atomoxetine"
+]
+},
+"atorvastatin calcium, film coated": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"atorvastatin",
+"atorvastatin calcium",
+"film coated"
+]
+},
+"azithromycin": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"azithromycin"
+]
+},
+"azithromycin dihydrate": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"azithromycin",
+"azithromycin dihydrate"
+]
+},
+"baclofen": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"baclofen"
+]
+},
+"bismuth subcitrate potassium, metronidazole and tetracycline hydrochloride": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"bismuth subcitrate",
+"bismuth subcitrate potassium, metronidazole and tetracycline hydrochloride",
+"metronidazole",
+"tetracycline"
+]
+},
+"brivaracetam": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"brivaracetam"
+]
+},
+"bumetanide": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"bumetanide"
+]
+},
+"bupivacaine hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"bupivacaine",
+"sensorcaine"
+]
+},
+"buprenorphine and naloxone": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"buprenorphine",
+"buprenorphine and naloxone",
+"naloxone"
+]
+},
+"calcium acetate": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"calcium acetate"
+]
+},
+"chlordiazepoxide hydrochloride": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"chlordiazepoxide",
+"chlordiazepoxide hydrochloride"
+]
+},
+"chlorpromazine": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"chlorpromazine"
+]
+},
+"chlorzoxazone": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"chlorzoxazone"
+]
+},
+"cimetidine": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage"
+],
+"names": [
+"cimetidine"
+]
+},
+"ciprofloxacin hydrochloride": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"ciprofloxacin"
+]
+},
+"cisplatin": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"axycis",
+"cisplatin"
+]
+},
+"clindamycin hydrochloride": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"clindamycin",
+"clindamycin hydrochloride"
+]
+},
+"clindamycin phosphate": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"cleocin t",
+"clindamycin"
+]
+},
+"clobazam": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"clobazam"
+]
+},
+"clobetasol propionate": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"clobetasol propionate",
+"clobetasol propionate (emollient)"
+]
+},
+"clonidine": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings"
+],
+"names": [
+"clonidine"
+]
+},
+"clonidine hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"clonidine",
+"clonidine hydrochloride"
+]
+},
+"colchicine": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"colchicine"
+]
+},
+"dapagliflozin": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"dapagliflozin"
+]
+},
+"darunavir": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"darunavir"
+]
+},
+"dextrose and potassium chloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"dextrose",
+"potassium chloride",
+"potassium chloride in dextrose"
+]
+},
+"diclofenac potassium": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"diclofenac",
+"diclofenac potassium"
+]
+},
+"dicloxacillin sodium": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"dicloxacillin",
+"dicloxacillin sodium"
+]
+},
+"diethylpropion hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"diethylpropion",
+"diethylpropion hydrochloride er"
+]
+},
+"divalproex sodium": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"divalproex",
+"divalproex sodium"
+]
+},
+"doxepin hydrochloride": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"doxepin",
+"doxepin hydrochloride"
+]
+},
+"doxorubicin hydrochloride": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"doxorubicin",
+"oxderys"
+]
+},
+"duloxetine": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"duloxetine"
+]
+},
+"elacestrant": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"elacestrant",
+"orserdu"
+]
+},
+"enalapril maleate": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"enalapril",
+"enalapril maleate"
+]
+},
+"enalapril maleate and hydrochlorothiazide": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"enalapril",
+"enalapril maleate and hydrochlorothiazide",
+"hydrochlorothiazide"
+]
+},
+"entacapone": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"entacapone"
+]
+},
+"entecavir": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"entecavir"
+]
+},
+"eribulin mesylate": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"eribulin",
+"eribulin mesylate"
+]
+},
+"eszopiclone": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"eszopiclone"
+]
+},
+"ezetimibe": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"ezetimibe",
+"zetia"
+]
+},
+"famciclovir": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"famciclovir"
+]
+},
+"famotidine": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"famotidine"
+]
+},
+"filgrastim": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"filgrastim",
+"releuko"
+]
+},
+"flucytosine": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"flucytosine"
+]
+},
+"fluoxetine": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"fluoxetine"
+]
+},
+"flurandrenolide": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage"
+],
+"names": [
+"cordran",
+"flurandrenolide"
+]
+},
+"gabapentin": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"gabapentin"
+]
+},
+"haloperidol": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"haloperidol"
+]
+},
+"heparin sodium": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"heparin",
+"heparin sodium"
+]
+},
+"hydralazine hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"hydralazine",
+"hydralazine hydrochloride"
+]
+},
+"hydrochlorothiazide": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"hydrochlorothiazide"
+]
+},
+"hydroxyzine hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"hydroxyzine",
+"hydroxyzine hydrochloride"
+]
+},
+"irinotecan hydrochloride": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"irinotecan",
+"irinotecan hydrochloride"
+]
+},
+"isoproterenol hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"isoproterenol",
+"isoproterenol hydrochloride"
+]
+},
+"isosorbide mononitrate": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"isosorbide mononitrate"
+]
+},
+"ketamine hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"ketamine",
+"ketamine hydrochloride"
+]
+},
+"lacosamide": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"lacosamide"
+]
+},
+"levacetylleucine": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"aqneursa",
+"levacetylleucine"
+]
+},
+"levofloxacin": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"levofloxacin"
+]
+},
+"levothyroxine and liothyronine": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"levothyroxine",
+"liothyronine",
+"renthyroid"
+]
+},
+"levothyroxine sodium": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"levothyroxine",
+"levothyroxine sodium"
+]
+},
+"lidocaine hcl": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"lidocaine hcl",
+"xylocaine"
+]
+},
+"lidocaine hydrochloride and epinephrine": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"epinephrine",
+"lidocaine",
+"xylocaine"
+]
+},
+"lidocaine hydrochloride, epinephrine bitartrate injection, solution": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"epinephrine bitartrate injection",
+"lidocaine",
+"solution",
+"xylocaine"
+]
+},
+"liothyronine sodium": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"liothyronine",
+"liothyronine sodium"
+]
+},
+"lisinopril": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"lisinopril"
+]
+},
+"lisinopril and hydrochlorothiazide": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"hydrochlorothiazide",
+"lisinopril",
+"lisinopril and hydrochlorothiazide"
+]
+},
+"lithium carbonate": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"lithium",
+"lithium carbonate"
+]
+},
+"loncastuximab tesirine": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"loncastuximab tesirine",
+"zynlonta"
+]
+},
+"lorazepam": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"lorazepam"
+]
+},
+"lovastatin": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"lovastatin"
+]
+},
+"medroxyprogesterone acetate": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"medroxyprogesterone",
+"medroxyprogesterone acetate"
+]
+},
+"metformin hcl": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"metformin hcl"
+]
+},
+"metformin hydrochloride": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"metformin",
+"metformin hydrochloride"
+]
+},
+"methenamine, sodium phosphate, monobasic, methylene blue, and hyoscyamine sulfate": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"hyoscyamine",
+"methenamine",
+"methylene blue",
+"monobasic",
+"sodium phosphate",
+"urogesic blue"
+]
+},
+"methylphenidate": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"daytrana",
+"methylphenidate"
+]
+},
+"metolazone": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"metolazone"
+]
+},
+"metoprolol succinate": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"metoprolol",
+"metoprolol succinate"
+]
+},
+"metoprolol tartrate": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"metoprolol",
+"metoprolol tartrate"
+]
+},
+"midodrine hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"midodrine",
+"midodrine hydrochloride"
+]
+},
+"nabumetone": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"nabumetone"
+]
+},
+"nafcillin sodium": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"nafcillin"
+]
+},
+"naltrexone hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"naltrexone",
+"naltrexone hydrochloride"
+]
+},
+"naproxen": {
+"sections": [
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"naproxen"
+]
+},
+"nebivolol hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"nebivolol",
+"nebivolol hydrochloride"
+]
+},
+"nifedipine": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"nifedipine"
+]
+},
+"nitrofurantoin macrocrystals": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"nitrofurantoin macrocrystals"
+]
+},
+"norethindrone": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"norethindrone"
+]
+},
+"olanzapine": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"olanzapine"
+]
+},
+"olmesartan medoxomil / amlodipine besylate / hydrochlorothiazide": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"amlodipine",
+"hydrochlorothiazide",
+"olmesartan medoxomil",
+"olmesartan medoxomil / amlodipine besylate / hydrochlorothiazide"
+]
+},
+"paliperidone": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"paliperidone"
+]
+},
+"paroxetine hydrochloride": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"paroxetine"
+]
+},
+"penicillin g potassium": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"penicillin g",
+"penicillin g potassium"
+]
+},
+"pentetate zinc trisodium": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"pentetate zinc trisodium"
+]
+},
+"phenelzine sulfate": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"phenelzine",
+"phenelzine sulfate"
+]
+},
+"phentermine hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"phentermine",
+"phentermine hydrochloride"
+]
+},
+"phenytoin sodium": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"phenytoin",
+"phenytoin sodium"
+]
+},
+"pimicotinib": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"pimicotinib",
+"pimjetmi"
+]
+},
+"piperacillin and tazobactam": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"piperacillin",
+"piperacillin and tazobactam",
+"tazobactam"
+]
+},
+"polyethylene glycol-3350 and electrolytes with flavor pack": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"electrolytes with flavor pack",
+"gavilyte - c tm",
+"polyethylene glycol-3350"
+]
+},
+"potassium chloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"potassium chloride"
+]
+},
+"pravastatin sodium": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"pravastatin",
+"pravastatin sodium"
+]
+},
+"prazosin hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"prazosin",
+"prazosin hydrochloride"
+]
+},
+"prednisolone sodium phosphate": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"prednisolone",
+"prednisolone sodium phosphate"
+]
+},
+"prednisone": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"prednisone"
+]
+},
+"prochlorperazine": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"compro",
+"prochlorperazine"
+]
+},
+"pyridostigmine bromide": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"pyridostigmine",
+"pyridostigmine bromide"
+]
+},
+"ramelteon": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"ramelteon"
+]
+},
+"rosuvastatin calcium": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"rosuvastatin",
+"rosuvastatin calcium"
+]
+},
+"rufinamide": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"rufinamide"
+]
+},
+"sertaconazole nitrate": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"ertaczo",
+"sertaconazole"
+]
+},
+"sodium chloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"sodium chloride"
+]
+},
+"sodium chloride and potassium chloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"potassium chloride",
+"potassium chloride in sodium chloride",
+"sodium chloride"
+]
+},
+"sodium phosphate, monobasic, monohydrate and sodium phosphate, dibasic, anhydrous": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"anhydrous",
+"dibasic",
+"monobasic",
+"monohydrate",
+"sodium phosphate",
+"sodium phosphates"
+]
+},
+"spironolactone": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"spironolactone"
+]
+},
+"sumatriptan succinate": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"sumatriptan",
+"sumatriptan succinate"
+]
+},
+"temazepam": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"temazepam"
+]
+},
+"terazosin": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"terazosin"
+]
+},
+"thiamine hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"thiamine",
+"thiamine hydrochloride"
+]
+},
+"ticagrelor": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"ticagrelor"
+]
+},
+"tivozanib": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"fotivda",
+"tivozanib"
+]
+},
+"trazodone hydrochloride": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"trazodone",
+"trazodone hydrochloride"
+]
+},
+"triamcinolone acetonide": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage"
+],
+"names": [
+"triamcinolone acetonide"
+]
+},
+"trimethoprim": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"trimethoprim"
+]
+},
+"urea 41": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"urea 41",
+"urelixa"
+]
+},
+"ursosiol": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"ursodiol",
+"ursosiol"
+]
+},
+"valsartan and hydrochlorothiazide": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"hydrochlorothiazide",
+"valsartan",
+"valsartan and hydrochlorothiazide"
+]
+},
+"vancomycin hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"vancomycin",
+"vancomycin hydrochloride"
+]
+},
+"verapamil hydrochloride": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"verapamil",
+"verapamil hydrochloride"
+]
+},
+"voriconazole": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"voriconazole"
+]
+},
+"zaleplon": {
+"sections": [
+"adverse_reactions",
+"boxed_warning",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"warnings"
+],
+"names": [
+"zaleplon"
+]
+},
+"zoledronic acid": {
+"sections": [
+"adverse_reactions",
+"contraindications",
+"dosage_and_administration",
+"drug_interactions",
+"indications_and_usage",
+"use_in_specific_populations",
+"warnings_and_cautions"
+],
+"names": [
+"zoledronic acid"
+]
+}
+}

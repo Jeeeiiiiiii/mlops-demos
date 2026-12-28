@@ -1,0 +1,52 @@
+{
+ "fraud-detection-mlops": {
+  "branch": "demo/healthy-but-wrong",
+  "commit": "6b826d7a119a115e6d3b09b46498ab670087a970",
+  "files": {
+   "serving/predict.py": "fd0fc3af5f9a52fab262a135fe54c865d3f4b22e3e119cf8342054473af9670d",
+   "serving/feedback_store.py": "f2af08475269a2fa3841a381b4f6cceea0a3c2a4a315fce27b66407493e6518e"
+  }
+ },
+ "llmops-platform": {
+  "branch": "grab/failure-owners",
+  "commit": "f7bc4aa0088f98ecd69bd46be6f8a7cd5f20c10e",
+  "files": {
+   "rag/config.py": "8600cc864f017fe9ea4f8e58d44d5ad7e0e0578210e71508f11531595c74354f",
+   "rag/llm.py": "54f3f696c489de7752f2659b656de835a5ad2cb9e982d159bf5be1b375f33621",
+   "rag/release.py": "3ed70bf4ca471ceccca6ea0a26256231235917231d0667e3ecc1f09626e60617",
+   "rag/evaluate.py": "a7a17d231fb72a39ca353a8a3614485deff91e41e79d5319d2141d89a36faf5b",
+   "rag/triage.py": "6c626b96d797065b58a0d5b09a78110d545c8d407508a10db4c0ca268692a1d2",
+   "rag/promote.py": "7b0a2d06426dbf6e4f9ef41c1d1f1c52001903deff5a0a0c933b95ae5ad6feac",
+   "eval/golden.yaml": "319afb2862c0a59031154b356d4edd34156cb3d7183ead5682cec1b6fbcb19c2",
+   "eval/judge.yaml": "c9ec8ea239d22ee61a7f9cc4d4e748d597c843f6fdbd5bcb76d823262d537308",
+   "eval/owners.yaml": "45a9e7aec489f1c7e4c11e06e998b95a57f3b6388d8ba4245ad0b35d6bb2c7ee",
+   "releases/r1.yaml": "02a47e9cbe254931e88bfff528c3dd46e8daf72c7a2e1b7a06e7e91b08b58a21",
+   "releases/r2.yaml": "077f7ba5fe39e1e55f8c9cf90131516c4dbdd77fd3b45f41a33ac5c286e10ed3",
+   "prompts/grounded-answer-v1.txt": "00bb8eb4a2fd7cae4316676239bf7974dca39b914b98d857b9dab80a9a132813",
+   "prompts/grounded-answer-v2.txt": "3ba577146390e99f24b7b126dec4e8e609a8000e1d548cdf0da3d639df093754"
+  }
+ },
+ "training-preflight": {
+  "branch": "main",
+  "commit": "e3fddcc7f92739b86b05c9e55bb9d591724791b4",
+  "files": {
+   "preflight/config.py": "cd8f7a64fdb808c0230abf4127c0fb8a664881e97e6d38e7cc05d65b0edcb890",
+   "configs/fixed-prompt.toml": "335d187f391ad12171ba24809c677ddf96faaddedbd42107c492362730e84dcb"
+  }
+ },
+ "replay-evaluation": {
+  "branch": "main",
+  "commit": "c250c496d77fbb835319b65922ced21405f2c1a4",
+  "files": {
+   "replay/run.py": "fbcc56604c0eb871fc85e48d8d306ed7374cd2fe76912583ab66c0073c02306a",
+   "scenarios/missing_scene.py": "faee8fcfb009fa49260cf11eee0329fc20c3d29954dcd84d2a3d9e49bc757700"
+  }
+ },
+ "hybrid-training-platform": {
+  "branch": "ly/why-waiting",
+  "commit": "770ef61003cd4eb231aee19d686f317583ad9391",
+  "files": {
+   "gpuplat/why.py": "fac4ef9586f4281e0372b8fa6fae1a9cadaaec970bf6dcb16467c9120d41954c"
+  }
+ }
+}
