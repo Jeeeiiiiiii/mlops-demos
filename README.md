@@ -3,6 +3,14 @@
 Small demos of machine learning systems that look fine and aren't. Each page rebuilds one problem, shows what a simple check
 says, and shows what a better check says next to it.
 
+## The video page
+[`docs/`](docs/) is a plain web page with one short video per project. Open `docs/index.html` in a browser to see it.
+- **Replace a video:** save the new one under the same name in `docs/videos/`, for example `fraud.mp4`, and replace or delete `fraud.jpg`, its cover.
+- **Change the text or the order:** edit [`docs/projects.js`](docs/projects.js).
+- **Put it online:** GitHub repo → Settings → Pages → Deploy from a branch → `main`, `/docs`. Each video has its own link, such as `#fraud`.
+
+The rest of this file is about the interactive pages.
+
 | Page | It says | In fact | Project |
 |---|---|---|---|
 | `/fraud` | "Healthy" | The fraud model was reading scrambled inputs | [fraud-detection-mlops](https://github.com/Jeeeiiiiiii/fraud-detection-mlops) |
