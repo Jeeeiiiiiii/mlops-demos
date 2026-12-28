@@ -1,7 +1,7 @@
 {
  "fraud-detection-mlops": {
-  "branch": "demo/healthy-but-wrong",
-  "commit": "6b826d7a119a115e6d3b09b46498ab670087a970",
+  "branch": "deeaf7d",
+  "commit": "deeaf7d9c945d995b9a761bc353c7e027ba7117f",
   "files": {
    "serving/predict.py": "fd0fc3af5f9a52fab262a135fe54c865d3f4b22e3e119cf8342054473af9670d",
    "serving/feedback_store.py": "f2af08475269a2fa3841a381b4f6cceea0a3c2a4a315fce27b66407493e6518e"

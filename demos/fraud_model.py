@@ -99,4 +99,4 @@ st.markdown("Over three datasets the bug let 141 of 727 frauds through, instead 
 
 footer("fraud-detection-mlops", "the scoring code, the trained XGBoost model, and the bug, exactly as it was in the first version.",
        "the payments. They are easier than real fraud, so these numbers show what the bug does, not how good the model is.",
-       {"How it was measured": "https://github.com/Jeeeiiiiiii/fraud-detection-mlops/blob/demo/healthy-but-wrong/docs/results/healthy-but-wrong.md"})
+       {"How it was measured": "https://github.com/Jeeeiiiiiii/fraud-detection-mlops/blob/main/docs/results/healthy-but-wrong.md"})

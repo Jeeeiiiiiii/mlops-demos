@@ -15,7 +15,7 @@ HERE = Path(__file__).resolve().parent.parent
 REPOS = HERE.parent
 VENDOR = HERE / "vendor"
 SOURCES = {
-    "fraud-detection-mlops": ("demo/healthy-but-wrong", ["serving/predict.py", "serving/feedback_store.py"]),
+    "fraud-detection-mlops": ("deeaf7d", ["serving/predict.py", "serving/feedback_store.py"]),
     "llmops-platform": ("grab/failure-owners", [
         "rag/config.py", "rag/llm.py", "rag/release.py", "rag/evaluate.py", "rag/triage.py", "rag/promote.py",
         "eval/golden.yaml", "eval/judge.yaml", "eval/owners.yaml", "releases/r1.yaml", "releases/r2.yaml",
