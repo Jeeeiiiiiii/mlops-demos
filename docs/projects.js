@@ -1,14 +1,15 @@
 // The projects, in the order they are shown. The first one is shown large.
+// live: a page where visitors can try the project themselves. Leave it out if there is none.
 // Video: put NAME.mp4 in videos/. NAME.jpg is its cover; without it, the page shows a frame of the video.
 const PROJECTS = [
   {
     name: "fraud", title: "Fraud detection",
     line: "The service said healthy while fraud got through.",
     problem: "Training turned “visa” into the number 3. The live service made up its own number, so the model read scrambled inputs. Nothing crashed.",
-    built: "A service that loads the model and its number lists together, or refuses to start.",
+    built: "A service that loads the model and its number lists together, or refuses to answer.",
     result: "Frauds missed on the same payments: 141 of 727 with the bug, 16 after the fix.",
     note: "The payments are made up, and easier than real fraud.",
-    stack: "XGBoost, FastAPI, MLflow, Kafka", code: "fraud-detection-mlops",
+    stack: "XGBoost, FastAPI, MLflow, Kafka", code: "fraud-detection-mlops", live: "fraud/index.html",
   },
   {
     name: "signoff", title: "Model sign-off",

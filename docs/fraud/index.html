@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fraud detection, live</title>
+<meta name="description" content="A fraud service checks a week of made-up card payments. Bring back an old bug and watch the money leave while the health check stays green.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='3' fill='%230E2B27'/><circle cx='8' cy='8' r='3.4' fill='%23FF5A45'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="screen">
+  <header>
+    <h1>Fraud detection</h1>
+    <p>Every payment gets a score, and the risky ones are stopped. Bring back a bug this service once had, and keep an eye on its health check.</p>
+    <nav><a href="../index.html">All projects</a><a href="https://github.com/Jeeeiiiiiii/fraud-detection-mlops">Code<span> on GitHub</span></a></nav>
+  </header>
+  <div class="bar">
+    <p class="health"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7"/></svg>Health check: healthy</p>
+    <p id="state" role="status"></p>
+    <div class="buttons">
+      <button id="bug" class="main" type="button"></button>
+      <button id="pause" type="button">Pause</button>
+      <button id="try" type="button">Try a payment</button>
+    </div>
+  </div>
+  <main class="desk">
+    <section class="stage" aria-label="All payments so far">
+      <dl class="numbers">
+        <div class="hero"><dt><i class="key missed"></i>lost to fraud</dt><dd id="lost">$0</dd></div>
+        <div><dt><i class="key fine"></i>payments checked</dt><dd id="checked">0</dd></div>
+        <div><dt><i class="key stopped"></i>frauds stopped</dt><dd id="stopped-n">0 of 0</dd></div>
+        <div><dt><i class="key stopped"></i>honest customers stopped</dt><dd id="honest">0</dd></div>
+      </dl>
+      <div class="map"><canvas id="map" role="img" aria-label="World map. A lamp lights up in the country where each payment is made."></canvas></div>
+      <div class="time" id="time"><svg role="img" aria-label="Money lost to fraud over time, with the result of the health check above it. The same numbers are in the table at the bottom of the page."></svg><div class="tip" hidden></div></div>
+      <p class="clock"><b id="clock"></b><span>one second is one hour</span></p>
+    </section>
+    <aside>
+      <section class="list" id="missed"><h2>Got through <span>0</span></h2><p>Nothing yet. Bring the bug back and wait a few seconds.</p><ol></ol></section>
+      <section class="list" id="stopped"><h2>Stopped <span>0</span></h2><p>The first ones will show up here.</p><ol></ol></section>
+    </aside>
+  </main>
+</div>
+<section class="about">
+  <h2>What you're looking at</h2>
+  <div class="columns">
+    <div><h3>The bug</h3><p>In training, “visa” was turned into the number 3. The live service didn't have that list, so it made up its own number, for example 6574. The model still gave an answer, so nothing crashed.</p></div>
+    <div><h3>Why nobody noticed</h3><p>A health check asks if the service is up. It doesn't ask if the answers are right. Now the service loads its model and its number lists together, or it says it isn't ready.</p></div>
+    <div><h3>What is real</h3><p>The model. It was trained with the project's own code and runs in your browser, where it gives the same scores as the Python service.</p></div>
+    <div><h3>What is made up</h3><p>The payments. They are easier than real fraud, and frauds come from every country equally, on purpose. A real shop finds out weeks later which payments were fraud.</p></div>
+  </div>
+  <details id="days"><summary>The numbers per day</summary><table><thead><tr><th scope="col">Day</th><th scope="col">Payments</th><th scope="col">Frauds</th><th scope="col">Stopped</th><th scope="col">Got through</th><th scope="col">Lost</th><th scope="col">Honest customers stopped</th></tr></thead><tbody></tbody></table></details>
+  <p><a href="https://github.com/Jeeeiiiiiii/fraud-detection-mlops/blob/main/docs/results/healthy-but-wrong.md">How the project measured this bug</a></p>
+</section>
+<dialog id="inside" aria-labelledby="inside-title">
+  <button class="close" type="button" aria-label="Close">×</button>
+  <h2 id="inside-title">Look inside a payment</h2>
+  <p id="inside-about"></p>
+  <p class="starts"><span>Or start from</span></p>
+  <table>
+    <thead><tr><td></td><th scope="col">With the bug</th><th scope="col">Fixed</th></tr></thead>
+    <tbody id="inside-rows"></tbody>
+  </table>
+  <p class="note">The time and the earlier payments are the same in both.</p>
+  <p class="again"><button id="restart" type="button">Restart the service</button><span>Every restart makes up other numbers for the left column.</span></p>
+</dialog>
+<noscript><p style="padding:1rem">This page needs JavaScript. The code and the measured results are on <a href="https://github.com/Jeeeiiiiiii/fraud-detection-mlops">GitHub</a>.</p></noscript>
+<script src="data.js"></script>
+<script src="map.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -21,8 +21,8 @@ FPS = 30
 OVERLAY = """
 (() => { if (window.__cap) return;
   const cap = document.createElement('div'), dot = document.createElement('div');
-  cap.style.cssText = `position:fixed;left:0;right:0;bottom:0;z-index:9999999;background:#14171F;color:#fff;font:600 4vw/1.3 "Segoe UI",system-ui,sans-serif;
-    padding:18px 26px 22px;min-height:10.4vw;display:flex;align-items:center;box-sizing:content-box`;
+  cap.style.cssText = `position:fixed;left:0;right:0;bottom:0;z-index:9999999;background:#14171F;color:#fff;font:600 min(4vw,3.4vh)/1.3 "Segoe UI",system-ui,sans-serif;
+    padding:18px 26px 22px;min-height:min(10.4vw,9vh);display:flex;align-items:center;box-sizing:content-box`;
   dot.innerHTML = `<svg width="30" height="38" viewBox="0 0 24 30"><path d="M2 1v22l6-5 4 10 4-2-4-9h8z" fill="#14171F" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>`;
   dot.style.cssText = 'position:fixed;left:0;top:0;z-index:99999999;pointer-events:none;will-change:transform;transform:translate(82vw,72vh)';
   document.body.append(cap, dot); window.__cap = cap; window.__dot = dot; })()
@@ -112,13 +112,14 @@ class Browser:
 class Clip:
     """Records one browser into an MP4. Times are in seconds."""
 
-    def __init__(self, browser: Browser, path: Path):
+    def __init__(self, browser: Browser, path: Path, size="1080:1350"):
         import imageio_ffmpeg
 
         self.b, self.path, self.frames = browser, path, 0
         self.out = subprocess.Popen(
             [imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-f", "image2pipe", "-c:v", "mjpeg", "-r", str(FPS), "-i", "-",
-             "-vf", "scale=1080:1350:flags=lanczos", "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-pix_fmt", "yuv420p",
+             "-vf", f"scale={size}:flags=lanczos:in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709", "-c:v", "libx264", "-crf", "20", "-preset", "medium", "-pix_fmt", "yuv420p",
+             "-color_range", "tv", "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
              "-movflags", "+faststart", str(path)], stdin=subprocess.PIPE)
 
     def __enter__(self):

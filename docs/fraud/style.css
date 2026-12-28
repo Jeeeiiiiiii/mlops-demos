@@ -1,0 +1,103 @@
+@font-face {font-family:"Atkinson Hyperlegible Next"; src:url("../fonts/AtkinsonHyperlegibleNext-var.woff2") format("woff2"); font-weight:200 800; font-display:swap}
+:root {
+  --ink:#14171F; --soft:#505868; --line:#D9DEE5; --wash:#F3F5F8; --blue:#1D4ED8; --good:#11703A; --bad:#B3261E; --unsure:#8A5300;
+  --stage:#0E2B27; --land:#2B5750; --stage-ink:#F2FAF7; --stage-soft:#A6C5BC; --stage-line:#24504A; --fine:#CFF3E6; --stopped:#FFC145; --missed:#FF5A45; --healthy:#3FBF84;
+  --left:14.5rem; color-scheme:light}
+* {box-sizing:border-box}
+body {margin:0; background:#fff; color:var(--ink); font:1rem/1.45 "Atkinson Hyperlegible Next","Segoe UI",system-ui,sans-serif}
+h1, h2, h3, p, dl, dd, ol {margin:0; padding:0}
+ol {list-style:none}
+a {color:var(--blue)}
+button, select, input {font:inherit; color:inherit}
+:focus-visible {outline:3px solid var(--blue); outline-offset:2px; border-radius:6px}
+.screen {display:flex; flex-direction:column; gap:.9rem; height:100dvh; min-height:41rem; max-height:66rem; max-width:112rem; margin:0 auto; padding:1rem 1.25rem 1.25rem}
+
+header {display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:0 1.4rem; align-items:baseline}
+h1 {font-size:1.7rem; line-height:1.15; font-weight:700; letter-spacing:-.015em}
+header p {color:var(--soft); text-wrap:pretty}
+nav {display:flex; gap:1.2rem; white-space:nowrap}
+
+.bar {display:flex; align-items:center; gap:1.1rem}
+.health {display:flex; align-items:center; gap:.45rem; padding:.42rem .9rem .42rem .6rem; border-radius:99px; background:#E3F4EA; color:#0C5A2D; font-weight:600; white-space:nowrap}
+.health svg {width:1.25rem; height:1.25rem; border-radius:50%; background:var(--good); fill:none; stroke:#fff; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; padding:.1rem}
+#state {flex:1; min-width:0; text-wrap:pretty}
+#state.bug {color:var(--bad); font-weight:600}
+.buttons {display:flex; gap:.5rem}
+button {cursor:pointer}
+.buttons button, .starts button, .again button {padding:.55rem .95rem; border:1px solid #B9C1CC; border-radius:8px; background:#fff; font-weight:600; white-space:nowrap}
+.buttons button:hover, .starts button:hover, .again button:hover {background:var(--wash)}
+.buttons .main {min-width:11.6rem; border-color:var(--ink); background:var(--ink); color:#fff}
+.buttons .main:hover {background:#2B3140}
+#pause {min-width:5.2rem}
+
+.desk {flex:1; min-height:0; display:grid; grid-template-columns:minmax(0,1fr) 21.5rem; gap:1.25rem}
+.stage {position:relative; display:grid; grid-template-columns:var(--left) minmax(0,1fr); grid-template-rows:minmax(0,1fr) 9.6rem; min-height:0; border-radius:14px; overflow:hidden; background:var(--stage); color:var(--stage-ink)}
+.numbers {display:flex; flex-direction:column; gap:1.15rem; padding:1.5rem 0 0 1.5rem}
+.numbers div {display:flex; flex-direction:column-reverse}
+.numbers dd {font-size:1.6rem; line-height:1.15; font-weight:600; letter-spacing:-.01em}
+.numbers dt {display:flex; align-items:center; gap:.45rem; color:var(--stage-soft); line-height:1.25}
+.numbers .hero {margin-bottom:.35rem}
+.numbers .hero dd {font-size:3.1rem; line-height:1.05; font-weight:700; letter-spacing:-.03em}
+.numbers .hero dt {color:var(--stage-ink); font-size:1.08rem}
+.key {flex:none; width:.72rem; height:.72rem; border-radius:50%}
+.key.missed {background:var(--missed); box-shadow:0 0 0 1.5px #fff} .key.fine {background:var(--fine)} .key.stopped {border:2.5px solid var(--stopped)}
+.map {position:relative; min-width:0; min-height:0; margin:1rem 1rem 0 .5rem}
+.map canvas {position:absolute; inset:0; width:100%; height:100%}
+.clock {position:absolute; left:1.5rem; bottom:.4rem; display:flex; flex-direction:column-reverse; line-height:1.3; color:var(--stage-soft); font-size:.92rem; pointer-events:none}
+.clock b {color:var(--stage-ink); font-size:1.15rem; font-weight:600; font-variant-numeric:tabular-nums}
+.time {position:relative; grid-column:1/-1; min-width:0}
+.time svg {display:block; width:100%; height:100%; font-size:.92rem}
+.time text {fill:var(--stage-soft)} .time text.strong {fill:var(--stage-ink)} .time text.bug {fill:#FFB3A8; font-weight:600}
+.tip {position:absolute; top:.4rem; padding:.5rem .7rem; border-radius:8px; background:#fff; color:var(--ink); font-size:.92rem; line-height:1.35; pointer-events:none; white-space:nowrap}
+.tip b {display:block; font-size:1.05rem}
+
+aside {display:grid; grid-template-rows:minmax(0,1fr) minmax(0,1fr); gap:1rem; min-height:0}
+.list {display:flex; flex-direction:column; min-height:0}
+.list h2 {display:flex; justify-content:space-between; padding:0 .6rem .45rem; border-bottom:2px solid var(--ink); font-size:1.15rem; font-weight:700}
+.list h2 span {font-variant-numeric:tabular-nums}
+#missed h2 {border-color:var(--bad)}
+.list > p {padding:.7rem .6rem; color:var(--soft)}
+.list ol {flex:1; min-height:0; overflow-y:auto; scrollbar-width:thin}
+.list:has(li) > p {display:none}
+.row {display:grid; grid-template-columns:minmax(0,1fr) auto; gap:0 .8rem; width:100%; padding:.5rem .6rem; border:0; border-bottom:1px solid var(--line); background:none; text-align:left; line-height:1.35}
+.row:hover {background:var(--wash)}
+.row:focus-visible {outline-offset:-3px}
+.row b {font-weight:700} #missed .row b {color:var(--bad)}
+.row small {font-size:.92rem; color:var(--soft)} .row small:nth-child(even) {text-align:right}
+.row .oops {color:var(--unsure)}
+.new {animation:new 1.4s ease-out} @keyframes new {from {background:#FFE9C2}} #missed .new {animation-name:gone} @keyframes gone {from {background:#FFD3CD}}
+
+.about {max-width:112rem; margin:0 auto; padding:2.2rem 1.25rem 3rem}
+.about h2 {font-size:1.35rem; margin-bottom:1rem}
+.columns {display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:1.5rem 2rem}
+.columns h3 {font-size:1.02rem; margin-bottom:.2rem} .columns p {color:var(--soft); text-wrap:pretty}
+details {margin:1.8rem 0 1.2rem} summary {cursor:pointer; font-weight:600}
+#days table {margin-top:.8rem; border-collapse:collapse} #days th, #days td {padding:.4rem 1.6rem .4rem 0; border-bottom:1px solid var(--line); text-align:right; font-variant-numeric:tabular-nums; font-weight:400}
+#days thead th {color:var(--soft)} #days th:first-child {text-align:left}
+
+dialog {position:fixed; inset:0 0 0 auto; width:min(34rem,100vw); height:100dvh; max-width:none; max-height:none; margin:0; padding:1.2rem 1.6rem; border:0; color:inherit; background:#fff; overflow-y:auto; box-shadow:-1px 0 0 var(--line)}
+dialog::backdrop {background:rgb(14 27 25 / .45)}
+dialog[open] {animation:in .22s cubic-bezier(.2,.8,.3,1)} @keyframes in {from {transform:translateX(3rem); opacity:0}}
+dialog h2 {font-size:1.45rem; margin-right:3rem; line-height:1.2} #inside-about {margin-top:.3rem; font-size:1.06rem}
+.close {position:absolute; right:1.2rem; top:1.2rem; width:2.5rem; height:2.5rem; border:1px solid var(--line); border-radius:50%; background:#fff; font-size:1.4rem; line-height:1}
+.starts {display:flex; flex-wrap:wrap; align-items:center; gap:.45rem; margin:.8rem 0} .starts span {color:var(--soft)} .starts button {padding:.32rem .75rem}
+dialog table {width:100%; border-collapse:collapse}
+dialog th, dialog td {padding:.2rem 0; border-bottom:1px solid var(--line); text-align:left; font-weight:400}
+dialog thead th {font-weight:600; border-bottom:2px solid var(--ink)} dialog thead td {border-bottom:2px solid var(--ink)}
+dialog th + td, dialog td + td, dialog thead th {width:27%; padding-left:1rem; font-variant-numeric:tabular-nums}
+dialog .verdict td, dialog .verdict th {padding:.6rem 0; line-height:1.15} dialog .verdict td {padding-left:1rem; font-size:1.3rem; font-weight:700}
+dialog .group th {padding-top:.8rem; font-weight:600}
+dialog .wrong {color:var(--bad); font-weight:600} .right {color:var(--good)} .person {color:var(--unsure)}
+dialog label {display:grid; grid-template-columns:6.2rem minmax(0,1fr); align-items:center; gap:.4rem}
+dialog select, dialog input {width:100%; height:2.1rem; padding:0 .5rem; border:1px solid #B9C1CC; border-radius:6px; background:#fff}
+.note {margin-top:.7rem; color:var(--soft)} .again {display:flex; align-items:center; gap:.8rem; margin-top:.8rem; color:var(--soft)}
+
+@media (max-width:1240px) {header {grid-template-columns:minmax(0,1fr) auto} header p {grid-column:1/-1; grid-row:2}
+  :root {--left:12.6rem} .numbers .hero dd {font-size:2.6rem} .desk {grid-template-columns:minmax(0,1fr) 18.5rem} .columns {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:980px) {.screen {height:auto; max-height:none; min-height:0} .bar {flex-wrap:wrap} #state {flex-basis:100%; order:3} .buttons {margin-left:auto} .desk {display:block}
+  .stage {display:block} .numbers {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:start; gap:1rem; padding:1.2rem 1.2rem 0} .numbers .hero {grid-column:1/-1; margin:0} .map {height:min(48vw,27rem); margin:1rem .6rem 0}
+  .time {height:10rem} .clock {left:auto; right:1.2rem; top:1.3rem; bottom:auto; flex-direction:column; text-align:right} aside {display:block; margin-top:1.4rem} .list {height:21rem; margin-bottom:1.4rem}}
+@media (max-width:620px) {.screen {padding:.9rem .9rem 1rem} h1 {font-size:1.5rem} nav {gap:.9rem} nav span {display:none} #state {min-height:2.9em} .bar {gap:.7rem} .buttons {width:100%; margin:0} .buttons button {padding:.6rem .6rem} .buttons .main {flex:1; min-width:0}
+  .stage {margin:0 -.4rem} .numbers dd {font-size:1.3rem} .numbers dt {font-size:.92rem; align-items:flex-start} .numbers dt .key {margin-top:.18rem} .columns {grid-template-columns:1fr}
+  #days {overflow-x:auto} #days th, #days td {padding-right:1rem} dialog {padding:1.1rem 1rem} dialog label {grid-template-columns:1fr; gap:0; line-height:1.25} .note {font-size:.95rem} dialog th + td, dialog td + td, dialog thead th {width:25%; padding-left:.7rem} dialog .verdict td {font-size:1.1rem; padding-left:.7rem} .about {padding:1.6rem .9rem 2.4rem}}
+@media (prefers-reduced-motion:reduce) {.new, #missed .new, dialog[open] {animation:none}}
